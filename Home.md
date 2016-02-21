@@ -7,9 +7,13 @@ Welcome to the waifu2x-c-c-with-bat wiki!
 batchファイルの使い方が書いてあるわけではありません・・・というか最新版のReadmeを見たらわかるんじゃないかと思います。
 
 #### 参考:私の環境
+
 第二世代なCorei5
+
 Windows10Homeにした。結構快適
+
 Qosmioの画面一体型PC
+
 よって追加GPU なし
 
 ***
