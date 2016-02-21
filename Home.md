@@ -30,6 +30,7 @@ Qosmioの画面一体型PC
 ***
 
 - 入力できる画像の種類(converterの場合)
+
 > OpenCVのimreadが読めるフォーマット(png,bmp,jpeg,tiff等)なら読める。
 > imreadはシグネチャで判定してるので拡張子は見てない。
 > https://twitter.com/tanakmura/status/686974441184571392
