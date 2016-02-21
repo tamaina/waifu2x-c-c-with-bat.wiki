@@ -32,21 +32,31 @@ Qosmioの画面一体型PC
 - 入力できる画像の種類(converterの場合)
 
 > OpenCVのimreadが読めるフォーマット(png,bmp,jpeg,tiff等)なら読める。
+
 > imreadはシグネチャで判定してるので拡張子は見てない。
+
 > https://twitter.com/tanakmura/status/686974441184571392
+
 > 2016, 1月 12
 
 とのこと。つまり
 
 > Windows bitmaps - *.bmp, *.dib （常にサポートされます）
+
 > JPEG files - *.jpeg, *.jpg, *.jpe （ 注意2 を参照してください）
+
 > JPEG 2000 files - *.jp2 （ 注意2 を参照してください）
+
 > Portable Network Graphics - *.png （ 注意2 を参照してください）
+
 > Portable image format - *.pbm, *.pgm, *.ppm （常にサポートされます）
+
 > Sun rasters - *.sr, *.ras （常にサポートされます）
+
 > TIFF files - *.tiff, *.tif （ 注意2 を参照してください）
->
+
 > 注意2はmac用なので必要ない(ひどい)
+
 > http://opencv.jp/opencv-2svn/cpp/reading_and_writing_images_and_video.html
 
 が入出力できるらしい。
