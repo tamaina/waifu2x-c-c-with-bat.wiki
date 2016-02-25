@@ -72,3 +72,8 @@ Qosmioの画面一体型PC
 
 - cmykのjpegを突っ込んだ場合
  - 二つとも正しく動いてくれました。
+
+***
+
+- 新版と旧版ってどう違うの？
+ - githubの仕様に便乗して、https://github.com/tamaina/waifu2x/commits/11fcce0e9c56a033bccb20075641c532ce8d7dbc/images/hikaku/lena_waifu2x.png をご用意しました。Swipe機能を用いて各自でご確認ください。
