@@ -75,5 +75,5 @@ Qosmioの画面一体型PC
 
 ***
 
-- 新版と旧版ってどう違うの？
- - githubの仕様に便乗して、https://github.com/tamaina/waifu2x/commits/11fcce0e9c56a033bccb20075641c532ce8d7dbc/images/hikaku/lena_waifu2x.png をご用意しました。Swipe機能を用いて各自でご確認ください。
+- 新版と旧版[super]、animeスタイルアートモデルとphotoモデルってどう違うの？
+ - githubの仕様に便乗して、https://github.com/tamaina/waifu2x/commits/11fcce0e9c56a033bccb20075641c532ce8d7dbc/images/hikaku/lena_waifu2x.png をご用意しました。Swipe機能で各自でご確認ください。
